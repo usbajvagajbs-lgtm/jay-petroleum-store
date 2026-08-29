@@ -1,0 +1,10 @@
+{
+  "name": "vertex-media-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vertex Media static site with Supabase-backed portfolio admin.",
+  "scripts": {
+    "build": "node build-config.js",
+    "dev": "node build-config.js && npx --yes serve -l 5500 ."
+  }
+}

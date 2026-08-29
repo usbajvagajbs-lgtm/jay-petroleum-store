@@ -1,0 +1,9 @@
+# Real Supabase credentials — never commit this
+supabase-config.js
+
+# Local env file used by the deploy build script
+.env
+
+# OS/editor noise
+.DS_Store
+node_modules/
