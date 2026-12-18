@@ -19,6 +19,7 @@ import {
 import { useStore } from '@/lib/catalog';
 import { useAuth } from '@/lib/auth';
 import { useRoute } from '@/lib/route';
+import AdminApp from '@/pages/admin/AdminApp';
 import BrandIndex from '@/components/ProductGrid';
 import Reveal from '@/components/Reveal';
 
@@ -476,9 +477,6 @@ function Home() {
 
 export default function App() {
   const route = useRoute();
-  if (route === '/admin' || route === '/login') {
-    window.location.replace('/admin.html');
-    return null;
-  }
+  if (route === '/admin' || route === '/admin.html' || route === '/login') return <AdminApp />;
   return <Home />;
 }
